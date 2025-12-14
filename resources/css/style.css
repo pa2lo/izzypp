@@ -1,0 +1,163 @@
+:root {
+	--primary: #0D6EFD;
+}
+
+.app-body {
+	background-color: #eee;
+}
+
+.home-card-link:hover {
+	color: var(--primary);
+	border-color: var(--primary);
+}
+
+.empty-icon {
+	font-size: 4rem;
+}
+
+.dialog {
+	background: transparent;
+	padding: 0;
+	border: none;
+	margin: 0;
+	max-width: 100%;
+	max-height: 100%;
+}
+
+.form-field-wrapper + .form-field-wrapper {
+	margin-top: 1rem;
+}
+
+.modal.modal-narrow {
+	--bs-modal-width: 400px;
+}
+
+.form-input-icon {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	z-index: 6;
+	pointer-events: none;
+	place-content: center;
+	padding: 0 .5rem 0 .75rem;
+	opacity: .75;
+}
+.form-input-icon + .form-control {
+	padding-left: 2.25rem;
+}
+
+.table-nwrrow-col {
+	width: 0.5rem;
+}
+
+.btn.btn-ico {
+	width: 2rem;
+	height: 2rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 0;
+	line-height: 1;
+}
+.btn-ico .spinner-border {
+	width: 1.25rem;
+	height: 1.25rem;
+	border-width: .1875rem;
+}
+
+.btn-back {
+	line-height: 1.2;
+	color: inherit;
+
+	&:hover {
+		opacity: 0.75;
+	}
+}
+
+.card-header.border-top {
+	border-top-color: var(--bs-card-border-color) !important;
+}
+
+/* toaster */
+.toaster {
+	position: fixed;
+	top: 1.5rem;
+	inset-inline: 1.5rem;
+	pointer-events: none;
+	z-index: 21;
+}
+.iz-toast {
+	pointer-events: auto;
+	padding: 0.75rem 0;
+	margin: 0 0 1rem auto;
+	font-size: 0.875rem;
+	width: fit-content;
+	max-width: 20rem;
+	overflow: hidden;
+	user-select: none;
+	box-shadow: 0 0.125rem 0.625rem #0003;
+	position: relative;
+	isolation: isolate;
+	right: 0;
+	will-change: transform, opacity;
+}
+.iz-toast.isClickable {
+	cursor: pointer;
+}
+.iz-toast-icon {
+	font-size: 1.5rem;
+	margin: 0 0.75rem;
+}
+.iz-toast-text {
+	flex: 1;
+}
+.iz-toast-text-title {
+    font-weight: 600;
+}
+.iz-toast-text-message {
+	font-size: 0.8125rem;
+	margin: 2px 0 1px;
+}
+.iz-toast-close {
+	align-self: stretch;
+	margin: -0.75rem 0;
+	padding: 0 0.75rem;
+	font-size: 1.25rem;
+	opacity: 0.6;
+	transition: opacity .1s;
+	background-color: transparent;
+	border: none;
+	color: inherit;
+}
+.iz-toast-close:hover {
+	opacity: 1;
+}
+.toast-move, .toast-enter-active, .toast-leave-active {
+	transition: all .15s ease-in;
+}
+.toast-enter-from, .toast-leave-to {
+	opacity: 0;
+	transform: translateX(100%);
+}
+.toast-leave-active {
+	position: absolute;
+}
+
+/* loader on pagination */
+.iz-loader-outer {
+	min-height: 4rem;
+}
+.iz-loader {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: #eee6;
+	position: absolute;
+	inset: 0;
+	z-index: 15;
+}
+.iz-loader .spinner-border {
+	display: block;
+	width: 3.5rem;
+	height: 3.5rem;
+}
